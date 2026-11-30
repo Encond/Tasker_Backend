@@ -53,3 +53,6 @@ app:
         expiration: ${ACCESS_TOKEN_EXPIRATION}
       refresh:
         expiration: ${REFRESH_TOKEN_EXPIRATION}
+    code:
+      expiration: ${AUTH_CODE_EXPIRATION}
+      key-prefix: ${AUTH_CODE_KEY_PREFIX}
