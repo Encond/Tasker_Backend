@@ -23,6 +23,12 @@ public class EmailService {
 	private final JavaMailSender javaMailSender;
 	private final TemplateEngine templateEngine;
 
+	public void sendLoginCode(final String email, final String code) {
+		final Context context = new Context(Locale.getDefault(), Map.of("code", code));
+		final String html = this.templateEngine.process("login-code", context);
+		this.sendHtml(email, "Your authentication code", html);
+	}
+
 	public void sendPasswordResetToken(final String email, final String token) {
 		final String resetUrl = String.format("%s?token=%s&email=%s", this.emailProperties.passwordResetUrl(), token, email);
 		final Context context = new Context(Locale.getDefault(), Map.of("resetUrl", resetUrl));
