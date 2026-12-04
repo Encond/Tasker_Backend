@@ -56,3 +56,7 @@ app:
     code:
       expiration: ${AUTH_CODE_EXPIRATION}
       key-prefix: ${AUTH_CODE_KEY_PREFIX}
+    oauth:
+      exchange-code:
+        timeout: ${OAUTH_EXCHANGE_CODE_TIMEOUT}
+        key-prefix: ${OAUTH_EXCHANGE_CODE_KEY_PREFIX}
