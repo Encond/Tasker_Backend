@@ -209,16 +209,6 @@ This provides clear responsibilities without introducing unnecessary architectur
 
 ---
 
-## Scope & Limitations
-
-Tasker was developed as a backend engineering project focused on core Spring Boot concepts, application architecture, REST API development, authentication, database interactions, and business logic.
-
-The project emphasizes implementing essential backend functionality through a straightforward and maintainable architecture, while intentionally keeping certain production-oriented practices and infrastructure outside its scope.
-
-Its architecture can be extended with additional capabilities as the project evolves.
-
----
-
 ## Getting Started
 
 ### Prerequisites
